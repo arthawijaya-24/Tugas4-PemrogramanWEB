@@ -1,0 +1,135 @@
+
+/* halaman skill(keterampilan) */  
+.container{
+	display: flex;
+	justify-content:space-between;
+	align-items: center;
+}
+    
+.navbar{
+	background: linear-gradient(10deg, red, blue);
+	margin: 0;
+	padding: 20px 30px;
+}
+ 
+.nama{
+	font-size: 14pt;
+	font-weight: bold;
+	text-decoration: none;
+	color: white;
+}
+ 
+ 
+ 
+.menu{
+	margin: 0;
+	display: flex;
+	list-style: none;
+	padding: 0;			
+}
+ 
+.menu li{
+	padding-left: 0;
+	margin-right: 10\px;
+}
+ 
+.menu li a{
+	padding:10px;
+	color: white;
+	text-decoration: none;
+	display: inline-block;
+}
+
+a:hover{
+   background: linear-gradient(10deg, rgb(117, 32, 46), rgb(41, 10, 132));
+   border-radius: 5px;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #111;
+}
+
+.skills-section {
+  padding: 60px 80px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.skills-left {
+  flex: 1;
+  min-width: 300px;
+  margin-right: 40px;
+}
+
+.skills-left h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.skills-left p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.skill {
+  margin-bottom: 25px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.skill-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.skill-info .icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+.bar {
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background-color: #4A6CF7;
+  border-radius: 5px;
+}
+
+.skills-right {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skill-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
